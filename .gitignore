@@ -26,3 +26,9 @@ aidlc/diagnostics/
 .aidlc/worktree-meta.json
 .aidlc/base-source-listing.tsv
 # END AI-DLC:gitignore
+
+# Next.js dependencies and generated files
+/node_modules/
+/.next/
+/next-env.d.ts
+/out/
