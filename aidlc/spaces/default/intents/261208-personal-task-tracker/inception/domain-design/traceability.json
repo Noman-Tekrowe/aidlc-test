@@ -1,0 +1,43 @@
+{
+  "stage": "domain-design",
+  "upstream_ids": [
+    "FR1",
+    "FR2",
+    "FR3",
+    "FR4",
+    "FR5",
+    "FR6"
+  ],
+  "coverage": [
+    {
+      "id": "FR1",
+      "status": "OK",
+      "target": "TaskList"
+    },
+    {
+      "id": "FR2",
+      "status": "OK",
+      "target": "TaskList"
+    },
+    {
+      "id": "FR3",
+      "status": "OK",
+      "target": "TaskList"
+    },
+    {
+      "id": "FR4",
+      "status": "OK",
+      "target": "TaskList"
+    },
+    {
+      "id": "FR5",
+      "status": "OK",
+      "target": "TaskList"
+    },
+    {
+      "id": "FR6",
+      "status": "OK",
+      "target": "BrowserTaskStorage"
+    }
+  ]
+}
