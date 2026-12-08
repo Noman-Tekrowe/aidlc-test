@@ -1,0 +1,32 @@
+{
+  "stage": "code-generation",
+  "unit": "u2-pages-delivery",
+  "upstream_ids": [
+    "NFR4",
+    "NFR5",
+    "NFR6",
+    "NFR7"
+  ],
+  "coverage": [
+    {
+      "id": "NFR4",
+      "status": "OK",
+      "target": "next.config.ts"
+    },
+    {
+      "id": "NFR5",
+      "status": "OK",
+      "target": ".github/workflows/ci.yml"
+    },
+    {
+      "id": "NFR6",
+      "status": "OK",
+      "target": ".github/workflows/deploy.yml"
+    },
+    {
+      "id": "NFR7",
+      "status": "N/A",
+      "target": "Delivery evidence rather than application source. The code summary records the verified KAN-3 Jira story link for the feature-branch PR."
+    }
+  ]
+}

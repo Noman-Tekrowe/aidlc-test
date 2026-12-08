@@ -1,0 +1,11 @@
+{
+  "stage": "code-generation",
+  "unit": "u2-pages-delivery",
+  "version": 1,
+  "writes": [
+    { "path": ".github/workflows/ci.yml" },
+    { "path": ".github/workflows/deploy.yml" },
+    { "path": "next.config.ts" },
+    { "path": "tests/pages-delivery.test.ts" }
+  ]
+}
