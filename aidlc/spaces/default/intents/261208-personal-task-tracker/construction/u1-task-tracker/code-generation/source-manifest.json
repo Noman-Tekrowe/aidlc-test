@@ -1,0 +1,64 @@
+{
+  "stage": "code-generation",
+  "unit": "u1-task-tracker",
+  "version": 1,
+  "writes": [
+    {
+      "path": "eslint.config.mjs"
+    },
+    {
+      "path": "package-lock.json"
+    },
+    {
+      "path": "package.json"
+    },
+    {
+      "path": "postcss.config.mjs"
+    },
+    {
+      "path": "src/app/globals.css"
+    },
+    {
+      "path": "src/app/layout.tsx"
+    },
+    {
+      "path": "src/app/page.tsx"
+    },
+    {
+      "path": "src/components/task-form.tsx"
+    },
+    {
+      "path": "src/components/task-row.tsx"
+    },
+    {
+      "path": "src/components/task-tracker.tsx"
+    },
+    {
+      "path": "src/lib/browser-task-storage.ts"
+    },
+    {
+      "path": "src/lib/task-list.ts"
+    },
+    {
+      "path": "src/lib/task.ts"
+    },
+    {
+      "path": "src/lib/use-task-list.ts"
+    },
+    {
+      "path": "tests/browser-task-storage.test.ts"
+    },
+    {
+      "path": "tests/task-list.test.ts"
+    },
+    {
+      "path": "tests/task-tracker.test.tsx"
+    },
+    {
+      "path": "tsconfig.json"
+    },
+    {
+      "path": "vitest.config.ts"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "stage": "code-generation",
+  "unit": "u1-task-tracker",
+  "upstream_ids": [
+    "FR1",
+    "FR2",
+    "FR3",
+    "FR4",
+    "FR5",
+    "FR6",
+    "NFR1",
+    "NFR2",
+    "NFR3",
+    "NFR7"
+  ],
+  "coverage": [
+    {
+      "id": "FR1",
+      "status": "OK",
+      "target": "src/components/task-form.tsx"
+    },
+    {
+      "id": "FR2",
+      "status": "OK",
+      "target": "src/lib/task-list.ts"
+    },
+    {
+      "id": "FR3",
+      "status": "OK",
+      "target": "src/components/task-tracker.tsx"
+    },
+    {
+      "id": "FR4",
+      "status": "OK",
+      "target": "src/components/task-tracker.tsx"
+    },
+    {
+      "id": "FR5",
+      "status": "OK",
+      "target": "src/lib/task-list.ts"
+    },
+    {
+      "id": "FR6",
+      "status": "OK",
+      "target": "src/lib/browser-task-storage.ts"
+    },
+    {
+      "id": "NFR1",
+      "status": "OK",
+      "target": "src/components/task-tracker.tsx"
+    },
+    {
+      "id": "NFR2",
+      "status": "OK",
+      "target": "src/lib/use-task-list.ts"
+    },
+    {
+      "id": "NFR3",
+      "status": "OK",
+      "target": "src/lib/browser-task-storage.ts"
+    },
+    {
+      "id": "NFR7",
+      "status": "N/A",
+      "target": "Delivery evidence rather than application source. The code summary records the verified KAN-2 Jira story link for the feature-branch PR."
+    }
+  ]
+}
