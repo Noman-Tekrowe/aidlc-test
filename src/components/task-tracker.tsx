@@ -72,7 +72,7 @@ export function TaskTracker() {
   return (
     <main className="mx-auto w-full max-w-3xl px-3 pt-5 pb-12 sm:px-8 sm:pt-12">
       <header className="flex flex-wrap items-end justify-between gap-5 rounded-[1.75rem] bg-linear-to-br from-leaf-dark to-leaf px-5 py-6 text-white sm:px-8 sm:py-8">
-        <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">My Tasks</h1>
+        <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">New tasks</h1>
         <dl className="flex gap-5 text-sm text-leaf-light" aria-label="Task counts">
           <div>
             <dt>Active</dt>
