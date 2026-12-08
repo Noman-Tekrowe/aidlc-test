@@ -1,0 +1,4 @@
+{
+  "version": 1,
+  "exclude": ["out", "next-env.d.ts"]
+}
