@@ -1,0 +1,7 @@
+# GitHub Pages Deployment Configuration
+
+The Pages workflow in `.github/workflows/deploy.yml` starts on pushes to `main`. The build job uses Node 24, calls the official Pages configuration action, installs from the lockfile, builds the Next.js static export, and uploads `out/`. The deployment job depends on a successful build and uses the official Pages deploy action with Pages write and OIDC permissions. The production environment is `github-pages`. Next.js embeds `/aidlc-test` as the project path. [GitHub Pages action configuration](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
+
+The existing Pages publishing source was already set to GitHub Actions. The owner merged [PR #2](https://github.com/Noman-Tekrowe/aidlc-test/pull/2), and its merge commit `ec6f36dc22ad1bd0b3ff74aeed748a4795d9a8e1` triggered a successful build and deploy. The public site returned HTTP 200, its title was My Tasks, and all eight linked CSS and JavaScript assets returned HTTP 200 under `/aidlc-test/`. [Deployment run](https://github.com/Noman-Tekrowe/aidlc-test/actions/runs/48042230931) · [Live tracker](https://noman-tekrowe.github.io/aidlc-test/)
+
+Inputs: [CI configuration](../../construction/ci-pipeline/ci-config.md), [quality gates](../../construction/ci-pipeline/quality-gates.md) and [Build and Test](../../construction/build-and-test/build-and-test-summary.md).
